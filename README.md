@@ -2,7 +2,7 @@
 
 A Windows x64 command-line utility for loading RAM firmware onto the **Samsung VG-STC5000** camera.
 
-> **Supported camera:** Samsung VG-STC5000 only. Do not use this tool with other USB devices or Samsung camera models.
+> **Compatibility notice:** SamsungCamLoader has been tested only with the Samsung VG-STC5000. Other Samsung camera models have not been tested and are not officially supported. Do not attempt to load this firmware onto other devices.
 
 ## What it does
 
