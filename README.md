@@ -19,6 +19,12 @@ If the camera is already running (`04E8:2066`), `start` reports that it is ready
 
 The tool does **not** intentionally modify `MI_00` or `MI_01`.
 
+![1](https://i.postimg.cc/L8QnS7tj/1.png)
+(Program asking for proceed to load firmware.)
+
+![2](https://i.postimg.cc/rwZKTb1r/2.png)
+(Loading firmware into camera RAM.)
+
 ## Requirements
 
 - Windows 10 or Windows 11, 64-bit.
