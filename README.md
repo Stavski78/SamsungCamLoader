@@ -29,7 +29,7 @@ The prebuilt Windows executable does not require Rust to be installed. Rust and 
 
 ## Download and run
 
-This is a command-line application, not a graphical program. **Double-clicking the EXE is not the normal way to use it**: run it from PowerShell or Command Prompt so that you can see its output and enter the confirmation.
+This is a command-line application, not a graphical program. **Double-clicking the EXE is not the normal way to use it**: run it from PowerShell or Command Prompt so that you can see its output and enter the confirmation. (or use batch script included with exe file)
 
 1. Extract the release archive to a folder.
 2. Connect the VG-STC5000.
